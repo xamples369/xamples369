@@ -13,7 +13,7 @@
 
 **[Jungle Walk - live wallpaper]()** (Kotlin, libGDX) — a pixel-art live wallpaper: a waterfall falling into a pool, an overgrown Mayan pyramid, a treehouse with a ladder and a camp with a tent, under two layers of canopy moving in parallax. Grown from the same template as Lantern Walk, now its own world.
 
-**[LessonLight](https://xamples369.github.io/lessonlight-legal)** (Flutter, Android) — one thing of your own each morning: a law, a definition, a quote. It arrives as a single notification that stays in the panel all day; only the question shows, the answer waits for your tap. Recall, not reading. Offline, no account, no streaks.
+**[LessonLight](https://xamples369.github.io/lessonlight-legal)** (Flutter, Android) — one thing of your own each morning: a law, a definition, a quote. It arrives as a single notification that stays in the panel all day; only the question shows, the answer waits for your tap. Recall, not reading: miss it and it comes back in a few days, understand it and it visits rarely. Behind each question sits a real explanation — Markdown, formulas, images, diagrams, charts, step-by-step and try-it blocks. Any AI chatbot can write it: the app hands you the prompt, you paste the answer back through the clipboard, and if it didn't click, ask to have it explained differently. No internet permission, no account, no streaks; backup to a file you keep. Slovak and English.
 
 **[psychodiary](https://play.google.com/store/apps/details?id=sk.xamples369.psychodiary&hl=en)** (Flutter) — a mobile-first journal for personal
 mental-health tracking. Four quiet screens, a small JSON archive on the device, no cloud,
